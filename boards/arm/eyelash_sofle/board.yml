@@ -1,0 +1,9 @@
+board:
+  name: eyelash_sofle
+  full_name: Eyelash Sofle
+  vendor: eyelash
+  socs:
+    - name: nrf52840
+  variants:
+    - name: eyelash_sofle_left
+    - name: eyelash_sofle_right
