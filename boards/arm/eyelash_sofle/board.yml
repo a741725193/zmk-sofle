@@ -1,11 +1,11 @@
-board:
-  name: eyelash_sofle
-  full_name: Eyelash Sofle
-  vendor: eyelash
-  socs:
-    - name: nrf52840
-  variants:
-    - name: eyelash_sofle_left
-      qualifier: nrf52840
-    - name: eyelash_sofle_right
-      qualifier: nrf52840
+boards:
+  - name: eyelash_sofle_left
+    full_name: Eyelash Sofle Left
+    vendor: eyelash
+    socs:
+      - name: nrf52840
+  - name: eyelash_sofle_right
+    full_name: Eyelash Sofle Right
+    vendor: eyelash
+    socs:
+      - name: nrf52840
