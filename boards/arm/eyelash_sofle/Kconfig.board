@@ -1,4 +1,2 @@
-#
-# Copyright (c) 2024 The ZMK Contributors
-# SPDX-License-Identifier: MIT
-#
+# This file intentionally left empty.
+# In Zephyr HW model v2, board Kconfig is in Kconfig.<boardname> files.
