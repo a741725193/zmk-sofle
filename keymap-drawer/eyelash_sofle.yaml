@@ -63,7 +63,7 @@ layers:
   - RETURN
   - $$mdi:keyboard-space$$
   - Layer 2
-  - $$mdi:apple-keyboard-shift$$
+  - RIGHT GUI
   - Layer 3
   Layer 1:
   - F1
