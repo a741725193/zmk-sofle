@@ -6,4 +6,6 @@ board:
     - name: nrf52840
   variants:
     - name: eyelash_sofle_left
+      qualifier: nrf52840
     - name: eyelash_sofle_right
+      qualifier: nrf52840
