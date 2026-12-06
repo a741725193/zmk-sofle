@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT
+
+config EYELASH_ROLLER
+    bool "Eyelash Sofle roller encoder"
+    default y
+    depends on DT_HAS_EYELASH_ROLLER_ENABLED
+    depends on GPIO && SENSOR
+    help
+      Driver for the roller encoder on the Eyelash Sofle. Unlike the stock
+      EC11 driver it copes with the roller switching both of its outputs at
+      the same instant on every other detent.
