@@ -1,0 +1,19 @@
+description: |
+  Roller encoder on the Eyelash Sofle. Reports one detent as two quadrature
+  steps on the rotation channel, like alps,ec11 does.
+
+compatible: "eyelash,roller"
+
+properties:
+  a-gpios:
+    type: phandle-array
+    required: true
+    description: A pin for the encoder
+  b-gpios:
+    type: phandle-array
+    required: true
+    description: B pin for the encoder
+  steps:
+    type: int
+    required: true
+    description: Number of quadrature steps in one full rotation (two per detent)
