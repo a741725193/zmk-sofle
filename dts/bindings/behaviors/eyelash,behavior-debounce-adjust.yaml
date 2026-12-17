@@ -1,0 +1,11 @@
+description: Adjust the runtime key debounce value by a fixed number of milliseconds
+
+compatible: "eyelash,behavior-debounce-adjust"
+
+include: zero_param.yaml
+
+properties:
+  delta:
+    type: int
+    required: true
+    description: Milliseconds added on each press; negative values decrease the debounce time.
