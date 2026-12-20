@@ -72,7 +72,88 @@
         JIS_2_KEY_US: JIS_2_KEY_US {
             compatible = "zmk,behavior-mod-morph";
             label = "JIS_2_KEY_US";
-            bindings = <&kp N2>, <&kp DQT>;
+            bindings = <&kp N2>, <&kp LEFT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_6_KEY_US: JIS_6_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_6_KEY_US";
+            bindings = <&kp NUMBER_6>, <&kp EQUAL>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_7_KEY_US: JIS_7_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_7_KEY_US";
+            bindings = <&kp N7>, <&kp LS(NUMBER_6)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_8_KEY_US: JIS_8_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_8_KEY_US";
+            bindings = <&kp N8>, <&kp LS(SINGLE_QUOTE)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_9_KEY_US: JIS_9_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_9_KEY_US";
+            bindings = <&kp N9>, <&kp LS(N8)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_0_KEY_US: JIS_0_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_0_KEY_US";
+            bindings = <&kp N0>, <&kp LS(N9)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_minus_KEY_US: JIS_minus_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_MINUS_KEY_US";
+            bindings = <&kp MINUS>, <&kp LS(INT1)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_plus_KEY_US: JIS_plus_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_PLUS_KEY_US";
+            bindings = <&kp LS(MINUS)>, <&kp LS(SEMI)>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_colon_KEY_US: JIS_colon_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_COLON_KEY_US";
+            bindings = <&kp SEMICOLON>, <&kp SINGLE_QUOTE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        JIS_quot_KEY_US: JIS_quot_KEY_US {
+            compatible = "zmk,behavior-mod-morph";
+            label = "JIS_QUOT_KEY_US";
+            bindings = <&kp LS(N7)>, <&kp LS(N2)>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -110,11 +191,11 @@
 
         layer0 {
             bindings = <
-&kp ESC     &kp N1     &JIS_2_KEY_US  &kp N3        &kp N4     &kp N5    &kp UP_ARROW     &kp N6     &kp N7     &kp N8     &kp N9           &kp N0      &kp BACKSPACE
-&kp TAB     &kp Q      &kp W          &kp E         &kp R      &kp T     &kp DOWN_ARROW   &kp Y      &kp U      &kp I      &kp O            &kp P       &kp MINUS
-&kp CAPS    &kp A      &kp S          &kp D         &kp F      &kp G     &kp LEFT_ARROW   &kp H      &kp J      &kp K      &kp L            &kp SEMI    &kp APOS
-&kp LSHFT   &kp Z      &kp X          &kp C         &kp V      &kp B     &kp RIGHT_ARROW  &kp N      &kp M      &kp COMMA  &kp DOT          &kp FSLH    &kp ENTER
-&kp C_MUTE  &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &kp SPACE  &mo 1     &kp ENTER        &kp ENTER  &kp SPACE  &mo 2      &kp RIGHT_SHIFT  &kp DELETE
+&kp ESC     &kp N1     &JIS_2_KEY_US  &kp N3        &kp N4     &kp N5    &kp UP_ARROW     &JIS_6_KEY_US  &JIS_7_KEY_US  &JIS_8_KEY_US  &JIS_9_KEY_US    &JIS_0_KEY_US      &kp BACKSPACE
+&kp TAB     &kp Q      &kp W          &kp E         &kp R      &kp T     &kp DOWN_ARROW   &kp Y          &kp U          &kp I          &kp O            &kp P              &JIS_minus_KEY_US
+&kp CAPS    &kp A      &kp S          &kp D         &kp F      &kp G     &kp LEFT_ARROW   &kp H          &kp J          &kp K          &kp L            &JIS_colon_KEY_US  &JIS_quot_KEY_US
+&kp LSHFT   &kp Z      &kp X          &kp C         &kp V      &kp B     &kp RIGHT_ARROW  &kp N          &kp M          &kp COMMA      &kp DOT          &kp FSLH           &JIS_plus_KEY_US
+&kp C_MUTE  &kp LCTRL  &kp LEFT_GUI   &kp LEFT_ALT  &kp SPACE  &mo 1     &kp ENTER        &kp ENTER      &kp SPACE      &mo 2          &kp RIGHT_SHIFT  &kp DELETE
             >;
 
             sensor-bindings = <&rsr_vol &rsr_trans>;
