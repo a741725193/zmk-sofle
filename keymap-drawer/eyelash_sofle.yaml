@@ -62,8 +62,8 @@ layers:
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - RETURN
   - $$mdi:keyboard-space$$
-  - Layer 2
   - RIGHT GUI
+  - Layer 2
   - Layer 3
   Layer 1:
   - F1
@@ -192,12 +192,12 @@ layers:
   - $$mdi:mouse-left-click-outline$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {type: held}
   - {t: '$$mdi:transfer$$', type: trans}
+  - {type: held}
   - {t: '$$mdi:transfer$$', type: trans}
   Layer 3:
   - {t: '$$mdi:transfer$$', type: trans}
-  - $$mdi:brightness-5$$
+  - $$mdi:brightness-7$$
   - $$mdi:brightness-5$$
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
