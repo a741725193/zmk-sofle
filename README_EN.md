@@ -1,8 +1,20 @@
+## DYA Studio over Bluetooth
+
+1. Pair the keyboard, select Bluetooth output and choose Bluetooth in [DYA Studio](https://studio.dya.cormoran.works/). Neither USB nor BLE requires an unlock key.
+2. The left central advertises for 60 seconds when BLE becomes the active output. To advertise again, hold left L1 and tap **D**. This replaces the transparent D binding on L1. An existing session can continue after the window ends.
+3. Firmware rejects Studio profile changes over BLE. The page may show a failed switch. Select USB output and connect Studio over USB to switch profiles from the page. Hardware profile keys still work. Save before switching.
+
+Use trusted hosts only. The timer controls discovery and does not lock the editor.
+
+Press and release debounce both default to **3 ms**. A previously saved value takes precedence. To change it, set `debounce / ms` to 3 under Advanced Settings in DYA Studio and save.
+
+---
+
 # Debounce Adjustment
 
-**Last updated: 2026/12/18**
+**Last updated: 2026/12/22**
 
-The default debounce value is **6 ms** and can be adjusted from **1 to 20 ms**. **A smaller value lowers key response latency, but places higher demands on the mechanical performance of the switches**: noisy or slow switches may chatter, double-type or miss presses at very low values, in which case the debounce time should be increased; with good switches you can try 1–3 ms. The value is persisted across reboots and synced to both halves.
+The default debounce value is **3 ms** and can be adjusted from **1 to 20 ms**. **A smaller value lowers key response latency, but places higher demands on the mechanical performance of the switches**: noisy or slow switches may chatter, double-type or miss presses at very low values, in which case the debounce time should be increased; with good switches you can try 1–3 ms. The value is persisted across reboots and synced to both halves.
 
 ### With keys (layer 1)
 
@@ -17,7 +29,7 @@ The default debounce value is **6 ms** and can be adjusted from **1 to 20 ms**. 
 2. Open DYA Studio and go to the **Settings** tab.
 3. Expand **Advanced Settings** below Power Management.
 4. Expand the `debounce` section and edit `ms` (1–20). The value is written to RAM first.
-5. Click **Save** in the `debounce` section to persist it to flash; **Discard** reverts unsaved edits and **Reset** restores the default 6 ms.
+5. Click **Save** in the `debounce` section to persist it to flash; **Discard** reverts unsaved edits and **Reset** restores the default 3 ms.
 6. If the list is empty, click **Reload** in Advanced Settings. If `debounce` is still missing, make sure the latest firmware with the registered `debounce` custom subsystem is flashed.
 
 > The `debounce` section has Central / Peripheral sources. Editing Central or using the keys syncs to the other half automatically; editing only Peripheral changes the peripheral half alone.

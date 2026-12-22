@@ -6,7 +6,7 @@
  * ZMK's stock debounce implementation takes its press/release thresholds from
  * a compile-time struct zmk_debounce_config. This file:
  *   - registers a DYA Studio custom setting "debounce"/"ms" (1..20 ms,
- *     default 6 ms) so the value can also be edited from Advanced Settings;
+ *     default 3 ms) so the value can also be edited from Advanced Settings;
  *   - linker-wraps zmk_debounce_update() and substitutes the runtime value
  *     into a local copy of the config, avoiding any patch to ZMK itself;
  *   - mirrors changes made on the central half to the peripheral via a split

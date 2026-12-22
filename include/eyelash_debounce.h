@@ -10,7 +10,7 @@
 
 #define EYELASH_DEBOUNCE_MIN_MS 1
 #define EYELASH_DEBOUNCE_MAX_MS 20
-#define EYELASH_DEBOUNCE_DEFAULT_MS 6
+#define EYELASH_DEBOUNCE_DEFAULT_MS 3
 
 /* Effective debounce in milliseconds currently used by the kscan drivers. */
 int32_t eyelash_debounce_get_ms(void);

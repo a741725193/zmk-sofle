@@ -10,3 +10,16 @@ if(CONFIG_EYELASH_DEBOUNCE_ADJUST)
   # value instead of the compile-time one, without patching ZMK itself.
   target_link_options(app PRIVATE "-Wl,--wrap=zmk_debounce_update")
 endif()
+
+if(CONFIG_EYELASH_ROLLER)
+  zephyr_library()
+  zephyr_library_sources(drivers/sensor/eyelash_roller.c)
+endif()
+
+if(CONFIG_ZMK_SPLIT_ROLE_CENTRAL AND CONFIG_ZMK_STUDIO_TRANSPORT_BLE)
+  target_sources(app PRIVATE
+    src/behaviors/behavior_studio_adv.c
+    src/studio/ble_profile_guard.c
+  )
+  target_link_options(app PRIVATE "-Wl,--wrap=zmk_ble_prof_select")
+endif()
