@@ -1,3 +1,29 @@
+## 固件更新与刷写步骤
+
+本版优化了蓝牙连接延迟，依次优先请求 7.5、11.25 和 15 毫秒的连接间隔，实际值由主机决定。按键按下和松开的默认防抖时间均为 **3 毫秒**。按住左手 MO1 满 3 秒，可在左手主控屏幕查看实际连接间隔和 P 值，松开即恢复原画面。
+
+**升级前请先备份自定义键位和设置。** 重置会清除已保存的设置和蓝牙配对。为使新版默认值生效，请使用同一型号、同一分支固件包，按以下顺序操作。
+
+1. 先将同一个 `settings_reset` 固件分别刷入左手和右手，等两边完成重置。
+2. 再将文件名含 `left` 的固件刷入左手，含 `right` 的固件刷入右手。
+3. 重启两半，在电脑或手机上移除旧配对，重新配对。恢复自定义设置时，请保留 3 毫秒防抖值。
+
+本版已支持通过蓝牙在 **DYA Studio** 中改键。蓝牙传输较慢，读取配置和保存改动都可能需要较长时间。请等待操作完成后再断开连接。**建议优先用 USB 数据线连接左手主控进行改键。**
+
+## Firmware update and flashing instructions
+
+To reduce Bluetooth latency, the keyboard requests a 7.5 ms connection interval first, then 11.25 ms and 15 ms if needed. The host determines the actual interval. Both press and release debounce default to **3 ms**. Hold MO1 on the left half for 3 seconds to see the negotiated interval and peripheral latency (P) on the left display. Release MO1 to return to the normal screen.
+
+**Back up your custom keymap and settings first.** Resetting clears saved settings and Bluetooth pairings. To apply the new defaults, use one firmware package for your model and branch and follow these steps in order.
+
+1. Flash the same `settings_reset` firmware to each half. Wait for both resets to finish.
+2. Flash the file containing `left` to the left half and the file containing `right` to the right half.
+3. Restart both halves, forget the old pairing on your computer or phone, and pair again. Keep debounce at 3 ms when restoring custom settings.
+
+You can now remap keys over Bluetooth in **DYA Studio**. Bluetooth transfers are slower, so loading and saving settings can take longer. Wait for each operation to finish before disconnecting. **For faster editing, connect the left half via a USB data cable.**
+
+---
+
 ## DYA Studio 蓝牙改键
 
 1. 将键盘与电脑配对，选择蓝牙输出，再打开 [DYA Studio](https://studio.dya.cormoran.works/) 选择 Bluetooth。USB 和蓝牙均无需解锁。
@@ -5,8 +31,6 @@
 3. 蓝牙改键时，固件会拒绝 Studio 的通道切换请求，网页可能显示切换失败。如需通过页面切换，请先使用 USB 输出并通过 USB 连接 Studio。实体切换键仍可使用，切换前请保存改动。
 
 请仅连接可信设备。60 秒只限制广播时间，不会锁定改键权限。
-
-按下和释放的默认防抖均为 **3 ms**。已保存的自定义值优先。如需改为 3 ms，请在 DYA Studio 的 Advanced Settings 中将 `debounce / ms` 设为 3 并保存。
 
 ---
 

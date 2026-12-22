@@ -1,3 +1,17 @@
+## Firmware update and flashing instructions
+
+To reduce Bluetooth latency, the keyboard requests a 7.5 ms connection interval first, then 11.25 ms and 15 ms if needed. The host determines the actual interval. Both press and release debounce default to **3 ms**. Hold MO1 on the left half for 3 seconds to see the negotiated interval and peripheral latency (P) on the left display. Release MO1 to return to the normal screen.
+
+**Back up your custom keymap and settings first.** Resetting clears saved settings and Bluetooth pairings. To apply the new defaults, use one firmware package for your model and branch and follow these steps in order.
+
+1. Flash the same `settings_reset` firmware to each half. Wait for both resets to finish.
+2. Flash the file containing `left` to the left half and the file containing `right` to the right half.
+3. Restart both halves, forget the old pairing on your computer or phone, and pair again. Keep debounce at 3 ms when restoring custom settings.
+
+You can now remap keys over Bluetooth in **DYA Studio**. Bluetooth transfers are slower, so loading and saving settings can take longer. Wait for each operation to finish before disconnecting. **For faster editing, connect the left half via a USB data cable.**
+
+---
+
 ## DYA Studio over Bluetooth
 
 1. Pair the keyboard, select Bluetooth output and choose Bluetooth in [DYA Studio](https://studio.dya.cormoran.works/). Neither USB nor BLE requires an unlock key.
@@ -5,8 +19,6 @@
 3. Firmware rejects Studio profile changes over BLE. The page may show a failed switch. Select USB output and connect Studio over USB to switch profiles from the page. Hardware profile keys still work. Save before switching.
 
 Use trusted hosts only. The timer controls discovery and does not lock the editor.
-
-Press and release debounce both default to **3 ms**. A previously saved value takes precedence. To change it, set `debounce / ms` to 3 under Advanced Settings in DYA Studio and save.
 
 ---
 
