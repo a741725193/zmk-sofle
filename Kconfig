@@ -1,0 +1,23 @@
+# SPDX-License-Identifier: MIT
+
+config EYELASH_DEBOUNCE_ADJUST
+    bool "Runtime adjustable key debounce and Debounce +/- behaviors"
+    default y
+    depends on ZMK_CUSTOM_SETTINGS
+    depends on ZMK_DEBOUNCE
+    help
+      Exposes the key debounce time as the DYA Studio custom setting
+      "debounce"/"ms" (1-20 ms, default 3 ms), applies the runtime value in
+      zmk_debounce_update() and syncs it to the peripheral half. Also builds
+      the zero-parameter eyelash,behavior-debounce-adjust behavior driver used
+      by the Debounce +/- keys in the keymap.
+
+config EYELASH_ROLLER
+    bool "Eyelash Sofle roller encoder"
+    default y
+    depends on DT_HAS_EYELASH_ROLLER_ENABLED
+    depends on GPIO && SENSOR
+    help
+      Driver for the roller encoder on the Eyelash Sofle. Unlike the stock
+      EC11 driver it copes with the roller switching both of its outputs at
+      the same instant on every other detent.
