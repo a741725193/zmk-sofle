@@ -481,11 +481,11 @@ parse_config:
     BT_SEL: $$mdi:bluetooth-connect$$
 
     # Settings
-    C_BRI_UP: $$mdi:brightness-5$$
-    C_BRIGHTNESS_INC: $$mdi:brightness-5$$
-    C_BRI_DN: $$mdi:brightness-7$$
-    C_BRI_DEC: $$mdi:brightness-7$$
-    C_BRIGHTNESS_DEC: $$mdi:brightness-7$$
+    C_BRI_UP: $$mdi:brightness-7$$
+    C_BRIGHTNESS_INC: $$mdi:brightness-7$$
+    C_BRI_DN: $$mdi:brightness-5$$
+    C_BRI_DEC: $$mdi:brightness-5$$
+    C_BRIGHTNESS_DEC: $$mdi:brightness-5$$
 
     # System
     C_POWER: $$mdi:power-standby$$
